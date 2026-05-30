@@ -2,6 +2,9 @@
 
 A beginner-friendly Python chatbot that uses uploaded PDF documents as the only source of truth. The system extracts PDF text, creates vector embeddings, stores them in FAISS, and answers user questions through Groq API.
 
+<img width="1920" height="1080" alt="screenshot-1780136907196" src="https://github.com/user-attachments/assets/9ed6202a-3560-418c-b355-79b011de67c7" />
+
+
 ## Features
 
 - Upload PDF documents
